@@ -1,0 +1,13 @@
+name: projeto_materia_enviorment
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - pip:
+    - pandas
+    - matplotlib
+    - numpy
+    - seaborn
+    - scikit-learn
+    - jupyter
+    - openpyxl
