@@ -7833,7 +7833,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
@@ -7854,7 +7854,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Carregar dataset</span>
@@ -7872,7 +7872,7 @@ a.anchor-link {
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[18]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[20]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -7952,7 +7952,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Análise inicial</span>
@@ -8009,10 +8009,11 @@ dtype: int64
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">le</span> <span class="o">=</span> <span class="n">LabelEncoder</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Trasnformando genero em números com labelEncoder</span>
+<span class="n">le</span> <span class="o">=</span> <span class="n">LabelEncoder</span><span class="p">()</span>
 <span class="n">df</span><span class="p">[</span><span class="s1">'Gender_Encoded'</span><span class="p">]</span> <span class="o">=</span> <span class="n">le</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">'Gender'</span><span class="p">])</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Mapeamento do Gênero:"</span><span class="p">)</span>
@@ -8045,7 +8046,7 @@ Male = 1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># --- Combinação 1: Idade, Renda Anual e Score de Gastos ---</span>
@@ -8061,7 +8062,7 @@ Male = 1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Escalonamento (Ajustamos e transformamos a base de treino)</span>
@@ -8077,7 +8078,7 @@ Male = 1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Descobrir número ideal de clusters - Elbow Method</span>
@@ -8115,7 +8116,7 @@ Male = 1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Testar Silhouette Score</span>
@@ -8156,7 +8157,7 @@ K=10 | Silhouette=0.3619
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Treinamento do Modelo (vamos manter 5 clusters para padronizar)</span>
@@ -8172,7 +8173,7 @@ K=10 | Silhouette=0.3619
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [26]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [28]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># --- Combinação 2: Gênero, Idade e Score de Gastos ---</span>
@@ -8194,13 +8195,10 @@ K=10 | Silhouette=0.3619
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [27]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [29]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Treinar clustering definitivo</span>
-<span class="n">kmeans</span> <span class="o">=</span> <span class="n">KMeans</span><span class="p">(</span><span class="n">n_clusters</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
-
-<span class="n">df</span><span class="p">[</span><span class="s2">"Cluster"</span><span class="p">]</span> <span class="o">=</span> <span class="n">kmeans</span><span class="o">.</span><span class="n">fit_predict</span><span class="p">(</span><span class="n">X_scaled1</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Mostrar clusterings</span>
 
 <span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
 </pre></div>
@@ -8213,7 +8211,7 @@ K=10 | Silhouette=0.3619
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[27]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[29]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8241,7 +8239,6 @@ K=10 | Silhouette=0.3619
 <th>Gender_Encoded</th>
 <th>Cluster_Comb1</th>
 <th>Cluster_Comb2</th>
-<th>Cluster</th>
 </tr>
 </thead>
 <tbody>
@@ -8255,7 +8252,6 @@ K=10 | Silhouette=0.3619
 <td>1</td>
 <td>2</td>
 <td>2</td>
-<td>2</td>
 </tr>
 <tr>
 <th>1</th>
@@ -8265,7 +8261,6 @@ K=10 | Silhouette=0.3619
 <td>15</td>
 <td>81</td>
 <td>1</td>
-<td>2</td>
 <td>2</td>
 <td>2</td>
 </tr>
@@ -8279,7 +8274,6 @@ K=10 | Silhouette=0.3619
 <td>0</td>
 <td>3</td>
 <td>1</td>
-<td>3</td>
 </tr>
 <tr>
 <th>3</th>
@@ -8291,7 +8285,6 @@ K=10 | Silhouette=0.3619
 <td>0</td>
 <td>2</td>
 <td>3</td>
-<td>2</td>
 </tr>
 <tr>
 <th>4</th>
@@ -8303,7 +8296,6 @@ K=10 | Silhouette=0.3619
 <td>0</td>
 <td>2</td>
 <td>3</td>
-<td>2</td>
 </tr>
 </tbody>
 </table>
@@ -8317,7 +8309,7 @@ K=10 | Silhouette=0.3619
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [28]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [30]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
@@ -8369,11 +8361,12 @@ K=10 | Silhouette=0.3619
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [29]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [31]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Interpretar os clusters</span>
-<span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"Cluster"</span><span class="p">)[[</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"-------- Cluster de Idade, Renda Anual e Score de Gastos --------"</span><span class="p">)</span>
+<span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"Cluster_Comb1"</span><span class="p">)[[</span>
     <span class="s2">"Age"</span><span class="p">,</span>
     <span class="s2">"Annual Income (k$)"</span><span class="p">,</span>
     <span class="s2">"Spending Score (1-100)"</span>
@@ -8387,8 +8380,15 @@ K=10 | Silhouette=0.3619
 <div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>-------- Cluster de Idade, Renda Anual e Score de Gastos --------
+</pre>
+</div>
+</div>
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[29]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[31]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8413,7 +8413,7 @@ K=10 | Silhouette=0.3619
 <th>Spending Score (1-100)</th>
 </tr>
 <tr>
-<th>Cluster</th>
+<th>Cluster_Comb1</th>
 <th></th>
 <th></th>
 <th></th>
@@ -8457,12 +8457,106 @@ K=10 | Silhouette=0.3619
 </div>
 </div>
 </div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=522dbe76">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [32]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"-------- Cluster de Gênero, Idade e Score de Gastos --------"</span><span class="p">)</span>
+<span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"Cluster_Comb2"</span><span class="p">)[[</span>
+    <span class="s2">"Age"</span><span class="p">,</span>
+    <span class="s2">"Annual Income (k$)"</span><span class="p">,</span>
+    <span class="s2">"Spending Score (1-100)"</span>
+<span class="p">]]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>-------- Cluster de Gênero, Idade e Score de Gastos --------
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[32]:</div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Age</th>
+<th>Annual Income (k$)</th>
+<th>Spending Score (1-100)</th>
+</tr>
+<tr>
+<th>Cluster_Comb2</th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>49.437500</td>
+<td>62.416667</td>
+<td>29.208333</td>
+</tr>
+<tr>
+<th>1</th>
+<td>48.109091</td>
+<td>58.818182</td>
+<td>34.781818</td>
+</tr>
+<tr>
+<th>2</th>
+<td>28.250000</td>
+<td>62.000000</td>
+<td>71.675000</td>
+</tr>
+<tr>
+<th>3</th>
+<td>28.438596</td>
+<td>59.666667</td>
+<td>67.684211</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
 </div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=960d6b54">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [30]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [33]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Nomear os grupos manualmente</span>
@@ -8483,7 +8577,7 @@ K=10 | Silhouette=0.3619
 
 <span class="n">df</span><span class="p">[</span><span class="s2">"Grupo"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">nomear_grupo</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 
-<span class="n">df</span><span class="p">[[</span><span class="s2">"CustomerID"</span><span class="p">,</span> <span class="s2">"Gender"</span><span class="p">,</span> <span class="s2">"Age"</span><span class="p">,</span> <span class="s2">"Annual Income (k$)"</span><span class="p">,</span> <span class="s2">"Spending Score (1-100)"</span><span class="p">,</span> <span class="s2">"Cluster"</span><span class="p">,</span> <span class="s2">"Grupo"</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
+<span class="n">df</span><span class="p">[[</span><span class="s2">"CustomerID"</span><span class="p">,</span> <span class="s2">"Gender"</span><span class="p">,</span> <span class="s2">"Age"</span><span class="p">,</span> <span class="s2">"Annual Income (k$)"</span><span class="p">,</span> <span class="s2">"Spending Score (1-100)"</span><span class="p">,</span> <span class="s2">"Cluster_Comb1"</span><span class="p">,</span>  <span class="s2">"Cluster_Comb2"</span><span class="p">,</span> <span class="s2">"Grupo"</span><span class="p">]]</span>
 </pre></div>
 </div>
 </div>
@@ -8494,7 +8588,7 @@ K=10 | Silhouette=0.3619
 </div>
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child jp-OutputArea-executeResult">
-<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[30]:</div>
+<div class="jp-OutputPrompt jp-OutputArea-prompt">Out[33]:</div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
 <div>
 <style scoped="">
@@ -8519,7 +8613,8 @@ K=10 | Silhouette=0.3619
 <th>Age</th>
 <th>Annual Income (k$)</th>
 <th>Spending Score (1-100)</th>
-<th>Cluster</th>
+<th>Cluster_Comb1</th>
+<th>Cluster_Comb2</th>
 <th>Grupo</th>
 </tr>
 </thead>
@@ -8532,6 +8627,7 @@ K=10 | Silhouette=0.3619
 <td>15</td>
 <td>39</td>
 <td>2</td>
+<td>2</td>
 <td>Baixa renda, baixo consumo</td>
 </tr>
 <tr>
@@ -8541,6 +8637,7 @@ K=10 | Silhouette=0.3619
 <td>21</td>
 <td>15</td>
 <td>81</td>
+<td>2</td>
 <td>2</td>
 <td>Baixa renda, alto consumo</td>
 </tr>
@@ -8552,6 +8649,7 @@ K=10 | Silhouette=0.3619
 <td>16</td>
 <td>6</td>
 <td>3</td>
+<td>1</td>
 <td>Baixa renda, baixo consumo</td>
 </tr>
 <tr>
@@ -8562,6 +8660,7 @@ K=10 | Silhouette=0.3619
 <td>16</td>
 <td>77</td>
 <td>2</td>
+<td>3</td>
 <td>Baixa renda, alto consumo</td>
 </tr>
 <tr>
@@ -8572,10 +8671,78 @@ K=10 | Silhouette=0.3619
 <td>17</td>
 <td>40</td>
 <td>2</td>
+<td>3</td>
 <td>Clientes medianos</td>
+</tr>
+<tr>
+<th>...</th>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+<td>...</td>
+</tr>
+<tr>
+<th>195</th>
+<td>196</td>
+<td>Female</td>
+<td>35</td>
+<td>120</td>
+<td>79</td>
+<td>1</td>
+<td>3</td>
+<td>Clientes premium</td>
+</tr>
+<tr>
+<th>196</th>
+<td>197</td>
+<td>Female</td>
+<td>45</td>
+<td>126</td>
+<td>28</td>
+<td>4</td>
+<td>1</td>
+<td>Alta renda, baixo consumo</td>
+</tr>
+<tr>
+<th>197</th>
+<td>198</td>
+<td>Male</td>
+<td>32</td>
+<td>126</td>
+<td>74</td>
+<td>1</td>
+<td>2</td>
+<td>Clientes premium</td>
+</tr>
+<tr>
+<th>198</th>
+<td>199</td>
+<td>Male</td>
+<td>32</td>
+<td>137</td>
+<td>18</td>
+<td>4</td>
+<td>0</td>
+<td>Alta renda, baixo consumo</td>
+</tr>
+<tr>
+<th>199</th>
+<td>200</td>
+<td>Male</td>
+<td>30</td>
+<td>137</td>
+<td>83</td>
+<td>1</td>
+<td>2</td>
+<td>Clientes premium</td>
 </tr>
 </tbody>
 </table>
+<p>200 rows × 8 columns</p>
 </div>
 </div>
 </div>
@@ -8586,23 +8753,36 @@ K=10 | Silhouette=0.3619
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [31]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [34]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Definindo os nomes dos arquivos</span>
-<span class="n">modelo_filename</span> <span class="o">=</span> <span class="s1">'kmeans_segmentacao.pkl'</span>
-<span class="n">scaler_filename</span> <span class="o">=</span> <span class="s1">'scaler_segmentacao.pkl'</span>
+<span class="n">modelo_filename_comb1</span> <span class="o">=</span> <span class="s1">'kmeans_segmentacao_comb1.pkl'</span>
+<span class="n">scaler_filename_comb1</span> <span class="o">=</span> <span class="s1">'scaler_segmentacao_comb1.pkl'</span>
+
+<span class="n">modelo_filename_comb2</span> <span class="o">=</span> <span class="s1">'kmeans_segmentacao_comb2.pkl'</span>
+<span class="n">scaler_filename_comb2</span> <span class="o">=</span> <span class="s1">'scaler_segmentacao_comb2.pkl'</span>
 
 <span class="c1"># Guardar o modelo KMeans (Combinação 1: Idade, Renda, Score)</span>
-<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">modelo_filename</span><span class="p">,</span> <span class="s1">'wb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_modelo</span><span class="p">:</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">modelo_filename_comb1</span><span class="p">,</span> <span class="s1">'wb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_modelo</span><span class="p">:</span>
     <span class="n">pickle</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="n">kmeans_comb1</span><span class="p">,</span> <span class="n">arquivo_modelo</span><span class="p">)</span>
 
 <span class="c1"># Guardar o StandardScaler correspondente</span>
-<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">scaler_filename</span><span class="p">,</span> <span class="s1">'wb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_scaler</span><span class="p">:</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">scaler_filename_comb1</span><span class="p">,</span> <span class="s1">'wb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_scaler</span><span class="p">:</span>
     <span class="n">pickle</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="n">scaler_comb1</span><span class="p">,</span> <span class="n">arquivo_scaler</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Modelo salvo com sucesso em: </span><span class="si">{</span><span class="n">modelo_filename</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Scaler salvo com sucesso em: </span><span class="si">{</span><span class="n">scaler_filename</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Modelo salvo com sucesso em: </span><span class="si">{</span><span class="n">modelo_filename_comb1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Scaler salvo com sucesso em: </span><span class="si">{</span><span class="n">scaler_filename_comb1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="c1"># Guardar o modelo KMeans (Combinação 2)</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">modelo_filename_comb2</span><span class="p">,</span> <span class="s1">'wb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_modelo</span><span class="p">:</span>
+    <span class="n">pickle</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="n">kmeans_comb1</span><span class="p">,</span> <span class="n">arquivo_modelo</span><span class="p">)</span>
+
+<span class="c1"># Guardar o StandardScaler correspondente</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">scaler_filename_comb2</span><span class="p">,</span> <span class="s1">'wb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_scaler</span><span class="p">:</span>
+    <span class="n">pickle</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="n">scaler_comb1</span><span class="p">,</span> <span class="n">arquivo_scaler</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Modelo salvo com sucesso em: </span><span class="si">{</span><span class="n">modelo_filename_comb2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Scaler salvo com sucesso em: </span><span class="si">{</span><span class="n">scaler_filename_comb2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8615,8 +8795,10 @@ K=10 | Silhouette=0.3619
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Modelo salvo com sucesso em: kmeans_segmentacao.pkl
-Scaler salvo com sucesso em: scaler_segmentacao.pkl
+<pre>Modelo salvo com sucesso em: kmeans_segmentacao_comb1.pkl
+Scaler salvo com sucesso em: scaler_segmentacao_comb1.pkl
+Modelo salvo com sucesso em: kmeans_segmentacao_comb2.pkl
+Scaler salvo com sucesso em: scaler_segmentacao_comb2.pkl
 </pre>
 </div>
 </div>
@@ -8627,7 +8809,7 @@ Scaler salvo com sucesso em: scaler_segmentacao.pkl
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [32]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [35]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># =====================================================================</span>
@@ -8635,11 +8817,11 @@ Scaler salvo com sucesso em: scaler_segmentacao.pkl
 <span class="c1"># =====================================================================</span>
 
 <span class="c1"># Carrega o modelo na memória</span>
-<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'kmeans_segmentacao.pkl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_modelo</span><span class="p">:</span>
-    <span class="n">modelo_carregado</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">arquivo_modelo</span><span class="p">)</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'kmeans_segmentacao_comb1.pkl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_modelo_comb1</span><span class="p">:</span>
+    <span class="n">modelo_carregado_comb1</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">arquivo_modelo_comb1</span><span class="p">)</span>
 
-<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'scaler_segmentacao.pkl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_scaler</span><span class="p">:</span>
-    <span class="n">scaler_carregado</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">arquivo_scaler</span><span class="p">)</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'scaler_segmentacao_comb1.pkl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_scaler_comb1</span><span class="p">:</span>
+    <span class="n">scaler_carregado_comb1</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">arquivo_scaler_comb1</span><span class="p">)</span>
 
 <span class="c1"># 4.1 Chegam 10 novos clientes na base do shopping</span>
 <span class="n">dados_novos_clientes</span> <span class="o">=</span> <span class="p">{</span>
@@ -8651,16 +8833,16 @@ Scaler salvo com sucesso em: scaler_segmentacao.pkl
 
 <span class="c1"># 4.2 Preparação: Usar o MESMO Scaler treinado lá atrás (APENAS transform)</span>
 <span class="c1"># Regra de ouro: Nunca usamos "fit" em dados de teste/novos!</span>
-<span class="n">X_novos_scaled</span> <span class="o">=</span> <span class="n">scaler_carregado</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">novos_clientes</span><span class="p">)</span>
+<span class="n">X_novos_scaled</span> <span class="o">=</span> <span class="n">scaler_carregado_comb1</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">novos_clientes</span><span class="p">)</span>
 
 <span class="c1"># 4.3 Previsão: Descobrir de qual cluster eles fazem parte</span>
-<span class="n">previsoes</span> <span class="o">=</span> <span class="n">modelo_carregado</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_novos_scaled</span><span class="p">)</span>
+<span class="n">previsoes</span> <span class="o">=</span> <span class="n">modelo_carregado_comb1</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_novos_scaled</span><span class="p">)</span>
 
 <span class="c1"># 4.4 Adicionando os resultados ao DataFrame para visualização</span>
 <span class="n">novos_clientes</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span> <span class="o">=</span> <span class="n">previsoes</span>
 <span class="n">novos_clientes</span><span class="p">[</span><span class="s1">'Perfil_Cliente'</span><span class="p">]</span> <span class="o">=</span> <span class="n">novos_clientes</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">nomear_grupo</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- Resultado: Classificação dos 10 Novos Clientes ---"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- Resultado: Classificação dos 10 Novos Clientes usando a Combinação 1: Idade, Renda Anual e Score de Gastos ---"</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">novos_clientes</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -8675,7 +8857,166 @@ Scaler salvo com sucesso em: scaler_segmentacao.pkl
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>
---- Resultado: Classificação dos 10 Novos Clientes ---
+--- Resultado: Classificação dos 10 Novos Clientes usando a Combinação 1: Idade, Renda Anual e Score de Gastos ---
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>Age</th>
+<th>Annual Income (k$)</th>
+<th>Spending Score (1-100)</th>
+<th>Cluster</th>
+<th>Perfil_Cliente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>22</td>
+<td>15</td>
+<td>80</td>
+<td>2</td>
+<td>Baixa renda, alto consumo</td>
+</tr>
+<tr>
+<th>1</th>
+<td>55</td>
+<td>80</td>
+<td>10</td>
+<td>4</td>
+<td>Alta renda, baixo consumo</td>
+</tr>
+<tr>
+<th>2</th>
+<td>30</td>
+<td>120</td>
+<td>95</td>
+<td>1</td>
+<td>Clientes premium</td>
+</tr>
+<tr>
+<th>3</th>
+<td>25</td>
+<td>25</td>
+<td>20</td>
+<td>3</td>
+<td>Baixa renda, baixo consumo</td>
+</tr>
+<tr>
+<th>4</th>
+<td>40</td>
+<td>45</td>
+<td>50</td>
+<td>3</td>
+<td>Clientes medianos</td>
+</tr>
+<tr>
+<th>5</th>
+<td>60</td>
+<td>90</td>
+<td>15</td>
+<td>4</td>
+<td>Alta renda, baixo consumo</td>
+</tr>
+<tr>
+<th>6</th>
+<td>19</td>
+<td>85</td>
+<td>85</td>
+<td>1</td>
+<td>Clientes premium</td>
+</tr>
+<tr>
+<th>7</th>
+<td>35</td>
+<td>60</td>
+<td>45</td>
+<td>3</td>
+<td>Clientes medianos</td>
+</tr>
+<tr>
+<th>8</th>
+<td>45</td>
+<td>30</td>
+<td>70</td>
+<td>2</td>
+<td>Baixa renda, alto consumo</td>
+</tr>
+<tr>
+<th>9</th>
+<td>28</td>
+<td>110</td>
+<td>8</td>
+<td>4</td>
+<td>Alta renda, baixo consumo</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9215bfb1">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [36]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Carrega o modelo na memória</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'kmeans_segmentacao_comb2.pkl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_modelo_comb2</span><span class="p">:</span>
+    <span class="n">modelo_carregado_comb2</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">arquivo_modelo_comb2</span><span class="p">)</span>
+
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s1">'scaler_segmentacao_comb2.pkl'</span><span class="p">,</span> <span class="s1">'rb'</span><span class="p">)</span> <span class="k">as</span> <span class="n">arquivo_scaler_comb2</span><span class="p">:</span>
+    <span class="n">scaler_carregado_comb2</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">arquivo_scaler_comb2</span><span class="p">)</span>
+
+<span class="n">novos_clientes</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">dados_novos_clientes</span><span class="p">)</span>
+
+<span class="n">X_novos_scaled</span> <span class="o">=</span> <span class="n">scaler_carregado_comb2</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">novos_clientes</span><span class="p">)</span>
+
+<span class="n">previsoes</span> <span class="o">=</span> <span class="n">modelo_carregado_comb2</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_novos_scaled</span><span class="p">)</span>
+
+<span class="n">novos_clientes</span><span class="p">[</span><span class="s1">'Cluster'</span><span class="p">]</span> <span class="o">=</span> <span class="n">previsoes</span>
+<span class="n">novos_clientes</span><span class="p">[</span><span class="s1">'Perfil_Cliente'</span><span class="p">]</span> <span class="o">=</span> <span class="n">novos_clientes</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">nomear_grupo</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- Resultado: Classificação dos 10 Novos Clientes usando a Combinação 2: Gênero, Idade e Score de Gastos ---"</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">novos_clientes</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>
+--- Resultado: Classificação dos 10 Novos Clientes usando a Combinação 2: Gênero, Idade e Score de Gastos ---
 </pre>
 </div>
 </div>
